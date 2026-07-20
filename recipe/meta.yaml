@@ -24,7 +24,7 @@ requirements:
   host:
     - cython
     - pip
-    - python
+    - python {{ python_min }}
     - setuptools >=70.0.0
   run:
     - Mathics3-Scanner >=10.0.1
@@ -33,7 +33,7 @@ requirements:
     - palettable    
     - pillow >=9.2
     - pint
-    - python
+    - python >={{ python_min }}
     - python-dateutil
     - python-magic
     - Pympler
